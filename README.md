@@ -1,6 +1,10 @@
 # Pinwall releases
 
-Installers for Pinwall. Download the latest `Pinwall-Setup-<version>.exe` from [Releases](https://github.com/ersizzle/pinwall-releases/releases/latest) and run it.
+Installers for Pinwall.
+
+**Download the newest version:** https://github.com/ersizzle/pinwall-releases/releases/latest/download/Pinwall-Setup.exe
+
+(Or pick a version on the [Releases](https://github.com/ersizzle/pinwall-releases/releases) page.)
 
 Once installed, Pinwall updates itself from here: it checks shortly after it starts and every few hours, downloads a new version in the background and asks to restart.
 
